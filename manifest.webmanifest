@@ -1,0 +1,31 @@
+{
+  "name": "Vietnam Trip FINAL ULTRA 2026",
+  "short_name": "Vietnam 2026",
+  "description": "לו״ז משפחתי מלא לווייטנאם 24/6–10/7",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "he",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0ea5a4",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "travel",
+    "productivity"
+  ]
+}
